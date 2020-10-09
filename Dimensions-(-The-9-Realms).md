@@ -6,13 +6,13 @@ Realm of the Aesir, joined to Midgard by the rainbow bridge Bifrost
 ## Alfheim
 Realm of the Elves
 
-## Hel
+## Hel (The Nether)
 Realm of those who died of illness or old age and then of most people
 
 ## Jotunheim
 Realm of the Giants and Frost Giants
 
-## Midgard
+## Midgard (Overworld)
 Realm of the Humans between Asgard and Jotunheim
 
 ## Muspelheim
