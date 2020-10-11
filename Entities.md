@@ -20,6 +20,9 @@ Watch-keeper for the aesir.  Protects bifrost.
 ### Sleipnir
 8-legged horse that is the child of Swathlfari and Loki.
 
+### Ratatoskr
+Ratatoskr is a squirrel who runs up and down the world tree Yggdrasil to carry messages between the eagle perched atop Yggdrasil, and the serpent Níðhöggr, who dwells beneath one of the three roots of the tree. 
+
 
 ## Enemies
 
