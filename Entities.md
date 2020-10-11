@@ -9,6 +9,9 @@ A summary of the mobs to be made.
 
 ### Freyr
 
+### Heimdall
+Watch-keeper for the aesir.  Protects bifrost.
+
 ## Animals
 
 ### Gullinbursti
@@ -17,12 +20,18 @@ A summary of the mobs to be made.
 ### Sleipnir
 8-legged horse that is the child of Swathlfari and Loki.
 
+
 ## Enemies
+
 
 ### Giants
 
+
 ### Fenrir
+One of Loki's children.  A wolf so large it can swallow the sun.
 
 ### Jormungadir
+One of Loki's children.  The midgaard searpent spits venom and is thiccy.  
 
 ### Surtr
+Fire demon thing that's seen in the movies.  Has a crazy fire sword and doesn't leave until Ragnarok.

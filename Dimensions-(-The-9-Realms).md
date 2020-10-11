@@ -1,6 +1,8 @@
 # The Nine Realms
 
-## Asgard
+It might be ambitious to create new dimensions for all these darn things, but I don't really think so.  Once we do it once we'll be masters.
+
+## Asgard 
 Realm of the Aesir, joined to Midgard by the rainbow bridge Bifrost
 
 ## Alfheim

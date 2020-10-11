@@ -19,3 +19,6 @@ When the gods grow old, they eat these apples to become young again.  [Wiki on I
 ### Dropnir (Golden replicating armband)
 
 "The Dripper".  Odin had this dope armband (Made by the son's of Ivaldi) that created more armbands on every ninth night.
+
+### Skithblathnir
+The second largest ship in Norse mythology. This ship folds up to the size of a scarf and always has a fair wind.
